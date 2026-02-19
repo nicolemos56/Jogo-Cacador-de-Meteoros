@@ -18,6 +18,6 @@ O projeto foi construído utilizando conceitos essenciais de Ciência da Computa
 *   **Cenário Animado:** Efeito de fundo infinito (*scrolling*) para simular velocidade.
 
 ---
-** Link do Projeto:** [Insira aqui o link do seu Scratch]
+** Link do Projeto:** https://scratch.mit.edu/projects/1281234604
 
 **Desenvolvido por:** Manuel de Deus 🇦🇴
